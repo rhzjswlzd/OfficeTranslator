@@ -1,0 +1,4 @@
+# Office 文档翻译工具依赖
+pywin32>=306
+openai>=1.0.0
+python-dotenv>=1.0.0
